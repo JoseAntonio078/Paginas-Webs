@@ -1,0 +1,577 @@
+/* nuestro root html tiene un font-size de 16px por defecto
+ equivalente a 1rem. rem es medida con respecto a root (html) 
+Utilizar rem para fuente pues se adapta a las distintas resoluciones */
+
+/* Solo si para páginas fullscreen sin barra de desplamiento */
+html, body {
+/*    height: 100%;*/
+}
+
+/* Definición de la fuente local */
+@font-face {
+    font-family: "roboto";
+    src: url(../font/Roboto-Regular.ttf);
+}
+
+/* Tamaño de la caja de borde a borde 
+padding y borde no modifica el tamaño del elemento */
+* {
+    box-sizing: border-box;
+}
+
+/* Reglas comunes a todos los elementos en body 
+margin:0 para quitar ese pequeño enmarcado blanco indeseable */
+body {
+    margin: 0;
+   font-family: "roboto";
+   background-color: #f1f2f3;
+    
+}
+.container {    
+    width: 98%;
+    margin: 0 auto;
+}
+
+header {
+    margin: 20px;
+}
+
+main {
+}
+
+footer {
+
+}
+
+/* flex orientación row */
+.row {
+    display: flex;
+}
+/* flex orientación column */
+.column {
+    display: flex;
+    flex-direction: column;
+}
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+/* Alineación eje principal center */
+.justify-content-center {
+    justify-content: center;
+}
+
+/* Alineación eje principal space beetween 
+si row = 1º y ultimo en izq y der resto reparten espacio
+si column =  1º y ultimo en arriba y abajo resto reparten espacio */
+.justify-content-between {
+    justify-content: space-between;
+}
+
+/* Alineación eje principal end
+si row = derecha
+si column = abajo */
+.justify-content-end {
+    justify-content: end;
+}
+.text-gray {
+    color: #f1f2f3;
+}
+
+/* Alineación eje secundario center 
+si row = centrado verticalmente
+si column = centrado horizontalmente */
+.align-items-center {
+    align-items: center;
+}
+
+.col-50 {
+    width: 50%;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.h-100 {
+    height: 100%;
+}
+
+.m-0 {
+    margin: 0;
+}
+
+.p-0 {
+    padding: 0;
+}
+
+/* Flotación */
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+/* limpiar flotación */
+.cb {
+    clear: both;
+}
+
+/* Position */
+.position-absolute {
+    position: absolute;
+}
+
+.position-relative {
+    position: relative;
+}
+
+/* Alineación del Texto centro */
+.text-center {
+    text-align: center;
+}
+
+/* Alineación del Texto derecha */
+.text-end {
+    text-align: end;
+}
+
+/* Fondo y texto negro y blanco */
+.bg-black {
+    background-color: black;
+}
+
+.text-black {
+    color: black;
+}
+
+.bg-white {
+    background-color: white;
+}
+
+.text-white {
+    color: white;
+}
+
+/* Reglas comunes botones */
+.btn {
+    border: 0;
+    padding: 15px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    padding-right: 60px;
+    padding-left: 60px;
+}
+
+/* Reglas específicas botón azul */
+.btn-black {
+   background-color: black;
+    color: white;
+}
+
+/* Reglas para las cajas de formularios */
+.box-form {
+/*    
+    border: solid 1px rgb(230, 228, 228);
+    background-color: #4d77a1;
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1rem;*/
+}
+.shadow {
+    box-shadow: 0 0 10px gainsboro;
+}
+
+nav ul, nav li {
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    list-style-type: none;
+    position: relative;
+    float: left;
+    margin-right: 30px;
+}
+
+nav ul li a:hover{
+    color: blue;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav ul li ul li{
+    display: flex;
+    align-items: center;
+    width: 270px;
+    margin: 0;
+    background-color: #232b2d;
+    height: 100%; 
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    font-size: small;
+}
+
+nav ul li ul li a{
+    color: white;
+}
+
+nav ul li ul {
+    position: absolute;
+    display: none;
+}
+nav li:hover ul {
+    display: block;
+}
+
+.p-r{
+    padding-right: 30px;
+}
+
+.portada{
+    background-image:url(../img/fondoPortada.jpeg);
+    background-size: cover;
+    width: 100%;
+    height: 650px;
+}
+
+.container2{
+    width: 85%;
+    margin: 0 auto;
+    padding-top: 20px;
+  
+}
+
+.col-50{
+    width: 50%;
+    height: 497px;
+    margin-top: 10%;
+}
+
+.col-2{
+    width: 24%;
+    background-color: white;
+}
+
+.title-card{
+    font-weight: normal;
+}
+
+.m-r{
+    margin-right: 15px;
+}
+
+.m-l{
+    margin-left: 15px ;
+}
+.m-l2{
+    margin-left: 100px ;
+}
+.m-l3{
+    margin-left: 140px ;
+    font-weight: bold;
+    cursor: pointer;
+}
+.m-l4{
+    margin-left: 40px ;
+    margin-right: 40px;
+}
+.font-p {
+    font-size: 0.8rem;
+}
+.font-n1 {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 55px;
+}
+.font-n2 {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 55px;
+
+}
+.font-n3 {
+    font-size: 0.9rem;
+    font-weight: bold;
+
+}
+.font-n4
+ {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 38px;
+
+}
+.container3 {
+    width: 100%;
+    margin: 0 auto;
+
+}
+.caja-container{
+    width: 100%;
+    margin: 0 auto;
+    background-color: #054553;
+    height: 500px;
+    margin-top: 25px;   
+    color: white;
+}
+.cajas-pelis {
+    width: 80%;
+    margin: 0 auto;
+    gap: 30px;
+}
+.caja1{
+    width: 33%;
+    margin: 0 auto;
+    background-color: aqua;
+}
+.caja2{
+    width: 33%;
+    margin: 0 auto;
+
+}
+.caja3{
+    width: 33%;
+    margin: 0 auto;
+
+}
+.container-letras{
+    width: 80%;
+    margin: 0 auto;
+
+}
+.letras {
+    width: 33%;
+    margin: 0 auto;
+    margin-left: 20px;
+}
+.m-t{
+    margin-top: 50px;
+}
+.m-t2{
+    margin-top: 100px;
+}
+.shop {
+    width: 90%;
+    margin: 0 auto;
+    height: 450px;
+}
+.shop-img {
+    background-image: url(../img/shop_disney_generic_banner_fy24_short_hero_v1_ab81a272.jpeg);
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+}
+img[src="img/logodisneyblanco.png"] {
+    margin-left: 80px;
+    margin-top: 120px;
+}
+.container-viajes {
+    width: 100%;
+    margin: 0 auto;
+    background-color: #f5f5f4;
+    height: 600px;
+    margin-top: 20px;
+}
+.caja-viaje{
+    width: 90%;
+    margin: 0 auto;
+    height: 500px;
+    gap: 20px;
+    margin-top: 20px;
+}
+.viaje1 {
+    width: 50%;
+    margin: 0 auto;
+    height: 550px;
+    background-color: white;
+}
+.viaje2 {
+    width: 25%;
+    margin: 0 auto;
+    height: 550px;
+    background-color: white;
+
+}
+.viaje3 {
+    width: 25%;
+    margin: 0 auto;
+    height: 550px;
+    background-color: white;
+
+}
+img[src="img/wdw_free_dining_offer_fy25_c169_3837_ad40dc43.jpeg"] {
+    width: 600px;
+}
+img[src="img/parks_wdw_q2roomoffer_po_r_db0a0275.jpeg"] {
+    width: 295px;
+}
+img[src="img/dcl_summer_itineraries_fy24_po_56f61823.jpeg"]{
+    width: 295px;
+}
+.font-negro{
+    font-size: 0.7rem;
+    font-weight: bold;
+    
+}
+.font-oso{
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-top: 59px;
+    
+}
+.font-princesa{
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin-top: 90px;
+}
+.container-peliculas{
+    width: 90%;
+    margin: 0 auto;
+    height: 400px;
+}
+.cajas-peliculas1 {
+    width: 20%;
+    margin: 0 auto;
+    height: 300px;
+}
+.cajas-peliculas2 {
+    width: 20%;
+    margin: 0 auto;
+    height: 300px;
+}
+.cajas-peliculas3 {
+    width: 20%;
+    margin: 0 auto;
+    height: 300px;
+}
+.cajas-peliculas4 {
+    width: 20%;
+    margin: 0 auto;
+    height: 300px;
+}
+.cajas-peliculas5 {
+    width: 20%;
+    margin: 0 auto;
+    height: 300px;
+}
+img[src="img/image_81e2d881.jpeg"] {
+    width: 220px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+img[src="img/image_64e50ade.jpeg"] {
+    width: 220px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+img[src="img/image_51013278.jpeg"] {
+    width: 220px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+img[src="img/image_8f1092df.jpeg"] {
+    width: 220px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+img[src="img/image_8fc56419.jpeg"] {
+    width: 220px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.texto:hover {
+    color: blue;
+    cursor: pointer;
+}
+.container-estrella {
+    width: 90%;
+    margin: 0 auto;
+    background-color: yellow;
+    height: 400px;
+    color: white;
+}
+.estrella {
+    background-image: url(../img/estrella.jpeg);
+    background-size: cover;
+    width: 100%;
+    height: 400px;
+}
+.caja-estrella {
+    width: 45%;
+    margin: 0 auto;
+    text-align: center;
+    height: 400px;
+    font-size: 2.8rem;
+    flex-direction: column; 
+}
+.container-footer{
+    width: 100%;
+    margin: 0 auto;
+    background-color: white;
+    height: 500px;
+}
+.footer-title {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.icons a {
+    font-size: 20px; 
+    color: black; 
+    transition: color 0.3s;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 0.85rem;
+}
+
+.footer-links a:hover {
+    color: blue;
+}
+
+.footer-logo img {
+    width: 100px;
+    margin: 15px 0;
+}
+
+.footer-text {
+    font-size: 0.75rem;
+    margin: 5px 0;
+}
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    font-size: 0.9rem;
+    color: black;
+}
